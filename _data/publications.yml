@@ -1,3 +1,11 @@
+- title: "Agentic policies: A tutorial"
+  authors: Benjamin A. Christie, Simon Stepputtis, Dylan P. Losey
+  venue: ""
+  year: 2026
+  note: ""
+  pdf: /pdfs/agenticpolicies.pdf
+  website: https://agenticpolicies.org/
+  figure: /images/publications/agenticpolicies.webp
 
 - title: "Inner product regularization for imitation learning"
   authors: Benjamin A. Christie, Tianyu Qiu, Amy H. Choi, David Fridovich-Keil, Dylan P. Losey
